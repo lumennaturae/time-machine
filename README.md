@@ -22,7 +22,7 @@ For Android phones and tablets. Download [time-machine.apk](https://github.com/l
 
 ## Good to know
 
-For phones and tablets with Android 9 or newer. The app goes online for the list of cities, to save one, and for the photos of a city you look at without saving it. All of it comes from GitHub, which sees your internet address and which pieces of a city the app asks for. The app keeps up to 200 MB of what you’ve looked at, so it doesn’t fetch it twice. It asks for your location only when you tap the button for it, and never sends it to us. Buildings can sit a metre or two out. The photos of 2011 show Christchurch after the earthquakes. The photos come from Canterbury Maps, Auckland Council, Toitū Te Whenua LINZ and their partners, and Auckland’s old maps from Auckland Libraries. They have not endorsed this app.
+For phones and tablets with Android 9 or newer. The app goes online for the list of cities, to save one, and for the photos of a city you look at without saving it. If you switch on small updates, it also asks for those once a day. All of it comes from GitHub, which sees your internet address and which pieces of a city the app asks for. The app keeps up to 200 MB of what you’ve looked at, so it doesn’t fetch it twice. It asks for your location only when you tap the button for it, and never sends it to us. Buildings can sit a metre or two out. The photos of 2011 show Christchurch after the earthquakes. The photos come from Canterbury Maps, Auckland Council, Toitū Te Whenua LINZ and their partners, and Auckland’s old maps from Auckland Libraries. They have not endorsed this app.
 
 ## How to install it
 
