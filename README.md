@@ -11,18 +11,18 @@ For Android phones and tablets. Download [time-machine.apk](https://github.com/l
 ## What it does
 
 - **Two wheels, no engine.** The outer one turns the decades, the inner one the years. The map stays put, so you can watch one corner for 80 years. It’s more exciting than it sounds.
-- **Every picture is real.** Christchurch has fifteen photos from the air and a map of the land in the first surveys, about 1850. Auckland has twenty photos and three old maps, the first from 1842. Nothing in between is made up. Where a photo stops short, one from a year close by shows through.
+- **Every picture is real.** Christchurch has nineteen photos from the air and a map of the land in the first surveys, about 1850. Auckland has twenty photos and three old maps, the first from 1842. Nothing in between is made up. Where a photo stops short, one from a year close by shows through.
 - **The buildings that have gone.** 71 of them in the two cities, though a few left a wall or a tower behind. Most have a photo. Tap one for its story, then see the spot from above, then and now.
 - **What was here before?** In Christchurch, tap the ground and it tells you what the surveyors wrote down. Often it’s swamp. This explains a few basements.
 - **Find a street.** Type its name, or the name of a building that has gone, and the map goes there. It works with no signal, and nobody else sees what you look for.
 - **Press play.** The years go by on their own while you sit there. Like normal, but you can pause it.
 - **It dresses for the year.** The dial and the lettering change with the decades. The seventies are very orange.
-- **One city at a time.** You only download the cities you want. Ōtautahi is about 350 MB and Tāmaki Makaurau about 770 MB, so do it on the Wi-Fi. After that it works with no signal. More cities later. We’re not saying when, which is a bit poor for a time machine.
+- **One city at a time.** You only download the cities you want. Ōtautahi is about 410 MB and Tāmaki Makaurau about 770 MB, so do it on the Wi-Fi. After that it works with no signal. More cities later. We’re not saying when, which is a bit poor for a time machine.
 - **English or te reo Māori.** Te reo for the buttons and dates we’re sure of. The stories are in English.
 
 ## Good to know
 
-For phones and tablets with Android 9 or newer. The app goes online only for the list of cities and to download one. Both come from GitHub, which sees your internet address when you do. It asks for your location only when you tap the button for it, and never sends it to us. Buildings can sit a metre or two out. Christchurch has no photos from the fifties and sixties yet. Auckland does. The photos of 2011 show Christchurch after the earthquakes. The photos come from Canterbury Maps, Auckland Council, Toitū Te Whenua LINZ and their partners, and Auckland’s old maps from Auckland Libraries. They have not endorsed this app.
+For phones and tablets with Android 9 or newer. The app goes online only for the list of cities and to download one. Both come from GitHub, which sees your internet address when you do. It asks for your location only when you tap the button for it, and never sends it to us. Buildings can sit a metre or two out. The photos of 2011 show Christchurch after the earthquakes. The photos come from Canterbury Maps, Auckland Council, Toitū Te Whenua LINZ and their partners, and Auckland’s old maps from Auckland Libraries. They have not endorsed this app.
 
 ## How to install it
 
