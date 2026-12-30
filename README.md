@@ -14,6 +14,7 @@ For Android phones and tablets. Download [time-machine.apk](https://github.com/l
 - **Every picture is real.** Fifteen photos from the air, 1941 to 2025, and a map of the land in the first surveys, about 1850. Nothing in between is made up.
 - **The buildings that have gone.** 48 of them, though a few left a wall or a tower behind. Most have a photo. Tap one for its story, then see the spot from above, then and now.
 - **What was here before?** Tap the ground and it tells you what the surveyors wrote down. Often it’s swamp. This explains a few basements.
+- **Find a street.** Type its name, or the name of a building that has gone, and the map goes there. It works with no signal, and nobody else sees what you look for.
 - **Press play.** The years go by on their own while you sit there. Like normal, but you can pause it.
 - **It dresses for the year.** The dial and the lettering change with the decades. The seventies are very orange.
 - **One city at a time.** You only download the cities you want. Ōtautahi is about 350 MB, so do it on the Wi-Fi. After that it works with no signal. More cities later. We’re not saying when, which is a bit poor for a time machine.
