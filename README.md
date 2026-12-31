@@ -13,11 +13,12 @@ For Android phones and tablets. Download [time-machine.apk](https://github.com/l
 - **Two wheels, no engine.** The outer one turns the decades, the inner one the years. The map stays put, so you can watch one corner for 80 years. It’s more exciting than it sounds.
 - **Every picture is real.** Christchurch has 23 photos from the air, four old maps, and the land in the first surveys, about 1850. Auckland has 28 photos and ten old maps, the first from 1842. Dunedin has 15 photos and five maps, from 1872. Wellington has 24 photos and nine maps, from 1840. Nothing in between is made up. Where a photo stops short, one from a year close by shows through.
 - **The buildings that have gone.** 88 of them in the four cities, though a few left a wall or a tower behind. Most have a photo. Tap one for its story, then see the spot from above, then and now.
+- **And the ones that turned up.** 47 newer places have a marker too: stadiums, parks, stations, the Beehive, the Sky Tower. The marker is hollow while they’re still being built, which in some cases is quite a few years.
 - **What was here before?** In Christchurch, tap the ground and it tells you what the surveyors wrote down. Often it’s swamp. This explains a few basements.
 - **Find a street.** Type its name, or the name of a building that has gone, and the map goes there. In a saved city it works with no signal. Either way, nobody else sees what you type.
 - **Press play.** The years go by on their own while you sit there. Like normal, but you can pause it.
 - **It dresses for the year.** The dial and the lettering change with the decades. The seventies are very orange.
-- **Look now, or save it for later.** Look at a city straight away over the internet, or save it and use it with no signal. Ōtautahi is about 480 MB, Tāmaki Makaurau 810 MB, Ōtepoti 450 MB and Pōneke 740 MB, so save on the Wi-Fi. More cities later. We’re not saying when, which is a bit poor for a time machine.
+- **Look now, or save it for later.** Look now uses the internet and shows the whole city, in the years that have photos of all of it. In the other years you get the city centre, with the nearest year around it. A saved city is the centre only, and works with no signal. Ōtautahi is about 480 MB, Tāmaki Makaurau 810 MB, Ōtepoti 450 MB and Pōneke 740 MB, so save on the Wi-Fi. More cities later. We’re not saying when, which is a bit poor for a time machine.
 - **English or te reo Māori.** Te reo for the buttons and dates we’re sure of. The stories are in English.
 
 ## Good to know
