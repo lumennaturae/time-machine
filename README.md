@@ -4,7 +4,7 @@ Time Machine Aotearoa shows our cities from the air, year by year. Turn the dial
 
 Free, with no ads, no accounts and no tracking.
 
-For Android phones and tablets. Download [time-machine.apk](https://github.com/lumennaturae/time-machine/releases/latest/download/time-machine.apk) (4 MB).
+For Android phones and tablets. Download [time-machine.apk](https://github.com/lumennaturae/time-machine/releases/latest/download/time-machine.apk) (5 MB).
 
 <p><img src="pictures/time-1.webp" width="31%" alt="Time Machine Aotearoa, screenshot 1"> <img src="pictures/time-2.webp" width="31%" alt="Time Machine Aotearoa, screenshot 2"> <img src="pictures/time-3.webp" width="31%" alt="Time Machine Aotearoa, screenshot 3"> <img src="pictures/time-4.webp" width="31%" alt="Time Machine Aotearoa, screenshot 4"> <img src="pictures/time-5.webp" width="31%" alt="Time Machine Aotearoa, screenshot 5"> <img src="pictures/time-6.webp" width="31%" alt="Time Machine Aotearoa, screenshot 6"></p>
 
