@@ -11,7 +11,7 @@ For Android phones and tablets. Download [time-machine.apk](https://github.com/l
 ## What it does
 
 - **Two wheels, no engine.** The outer one turns the decades, the inner one the years. The map stays put, so you can watch one corner for 80 years. It’s more exciting than it sounds.
-- **Every picture is real.** Christchurch has 23 photos from the air, four old maps, and the land in the first surveys, about 1850. Auckland has 28 photos and ten old maps, the first from 1842. Dunedin has 15 photos and five maps, from 1872. Wellington has 24 photos and nine maps, from 1840. Nothing in between is made up. Where a photo stops short, one from a year close by shows through.
+- **Every picture is real.** Christchurch has 23 photos from the air, four old maps, and the land in the first surveys, about 1850. Auckland has 28 photos and ten old maps, the first from 1842. Dunedin has 15 photos and five maps, from 1872. Wellington has 24 photos and nine maps, from 1840. Nothing in between is made up. Where a photo stops short, one from a year close by shows through, usually a little darker, so you can tell which is which.
 - **The buildings that have gone.** 88 of them in the four cities, though a few left a wall or a tower behind. Most have a photo. Tap one for its story, then see the spot from above, then and now.
 - **And the ones that turned up.** 47 newer places have a marker too: stadiums, parks, stations, the Beehive, the Sky Tower. The marker is hollow while they’re still being built, which in some cases is quite a few years.
 - **What was here before?** In Christchurch, tap the ground and it tells you what the surveyors wrote down. Often it’s swamp. This explains a few basements.
